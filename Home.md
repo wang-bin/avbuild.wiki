@@ -45,8 +45,9 @@ extract and append it's bin dir to PATH. then you can build ffmpeg with gcc or v
 If you build with vc and not vs2013, you have to download [c99wrap](https://github.com/libav/c99-to-c89/)
 
 
-[prebuilt FFmpeg](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
+## Prebuilt FFmpeg
 
+- [QtAV sourceforge (windows, linux, android](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
 
 ## TODO
 
