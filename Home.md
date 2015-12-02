@@ -23,7 +23,7 @@ in config-android.sh.
 After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}`
 
 
-## Build with VC 2013
+## Build with VC 2013 for Windows Desktop
 
 Open vs prompt, go to msys' bin dir and run
 
@@ -36,13 +36,21 @@ if get error about gawk, just ignore `make -ki`
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
 
-## Additional Tools Required for Windows
+## Additional Tools Required for Windows Desktop
 
 Your msys may lack of some command line tools that ffmpeg build system needs, such as pr, od, install, pkg-config, nasm. You can download one of build-ffmpeg-win-additinal-tools_msys2/gnuwin32.7z here: https://sourceforge.net/projects/qtav/files/depends/
 
 extract and append it's bin dir to PATH. then you can build ffmpeg with gcc or vc.
 
 If you build with vc and not vs2013, you have to download [c99wrap](https://github.com/libav/c99-to-c89/)
+
+
+## Windows Store
+
+MSYS2 is required. Modify msys2.bat in this project dir. Goto winstore dir, click a shortcut and a visual studio prompt window is shown. Run `call winstore.bat`. In the new shell window, goto this project dir
+
+    export FFSRC=/path/to/ffmpeg
+    ./build_ffmpeg.sh
 
 
 ## Prebuilt FFmpeg
@@ -53,4 +61,3 @@ If you build with vc and not vs2013, you have to download [c99wrap](https://gith
 
 - android multi archs
 - iOS multi archs
-- winrt
