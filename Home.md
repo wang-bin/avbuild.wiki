@@ -47,10 +47,7 @@ If you build with vc and not vs2013, you have to download [c99wrap](https://gith
 
 ## Windows Store
 
-MSYS2 is required. Modify msys2.bat in this project dir. Goto winstore dir, click a shortcut and a visual studio prompt window is shown. Run `call winstore.bat`. In the new shell window, goto this project dir
-
-    export FFSRC=/path/to/ffmpeg
-    ./build_ffmpeg.sh
+MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto winstore dir, click a shortcut. Follow the guide in the new shell window.
 
 
 ## Prebuilt FFmpeg
