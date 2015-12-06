@@ -1,6 +1,7 @@
 
-Supports mingw gcc, msvc(2013), android, ios, maemo5, maemo6(meego), sailfish os etc. Just put the script in ffmpeg source tree and run
+Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, maemo5, maemo6(meego), sailfish os etc. Just run
 
+    export FFSRC=/path/to/ffmpeg
     ./build_ffmpeg.sh
 
 You can pass an arguments to the script, `./build_ffmpeg.sh TARGET_OS TARGET_ARCH`.
