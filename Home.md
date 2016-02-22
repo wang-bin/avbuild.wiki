@@ -1,8 +1,8 @@
 
 Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, maemo5, maemo6(meego), sailfish os etc. Just run
 
-    export FFSRC=/path/to/ffmpeg
-    ./build_ffmpeg.sh
+    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
+    ./build_ffmpeg.sh            # build for host platform
 
 You can pass an arguments to the script, `./build_ffmpeg.sh TARGET_OS TARGET_ARCH`.
 
@@ -10,8 +10,7 @@ For example
 
     ./build_ffmpeg.sh android        # android armv7
     ./build_ffmpeg.sh android x86    # android x86
-    ./build_ffmpeg.sh ios
-    ./build_ffmpeg.sh ios_simulator  # ios x86
+    ./build_ffmpeg.sh ios arm64
 
 You may have to set some vars in `config-${TARGET_OS}.sh`.
 
@@ -37,19 +36,26 @@ if get error about gawk, just ignore `make -ki`
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
 
-## Additional Tools Required for Windows Desktop
-
-Your msys may lack of some command line tools that ffmpeg build system needs, such as pr, od, install, pkg-config, nasm. You can download one of build-ffmpeg-win-additinal-tools_msys2/gnuwin32.7z here: https://sourceforge.net/projects/qtav/files/depends/
-
-extract and append it's bin dir to PATH. then you can build ffmpeg with gcc or vc.
-
-If you build with vc and not vs2013, you have to download [c99wrap](https://github.com/libav/c99-to-c89/)
-
-
 ## Windows Store
 
 MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto winstore dir, click a shortcut. Follow the guide in the new shell window.
 
+
+## iOS
+
+To build for 1 architecture, run
+
+    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
+    ./build_ffmpeg.sh ios armv7 # or arm64, i386 etc
+
+The result libraries are in sdk-ios-armv7.
+
+To build universal libraries supports all architectures (default are armv7, arm64, i386, x86_64), run
+
+    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
+    ./ios.sh
+
+The result libraries are in sdk-ios
 
 ## Prebuilt FFmpeg
 
@@ -58,4 +64,3 @@ MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto win
 ## TODO
 
 - android multi archs
-- iOS multi archs
