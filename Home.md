@@ -64,3 +64,4 @@ The result libraries are in sdk-ios
 ## TODO
 
 - android multi archs
+- simplify vc build for desktop like winstore
