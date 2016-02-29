@@ -40,6 +40,10 @@ ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002
 
 MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto winstore dir, click a shortcut. Follow the guide in the new shell window.
 
+##### ARM ASM
+
+You need gas-preprocessor.pl and cpp.exe from gcc toolchain to build asm code. Otherwise asm code will be disabled. Due to MS arm-asm is not well supported by ffmpeg, NEON is disabled to avoid build error.
+
 
 ## iOS
 
