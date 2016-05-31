@@ -68,7 +68,7 @@ The result libraries are in sdk-ios
 
 ## Prebuilt FFmpeg
 
-- [QtAV sourceforge (windows, linux, android](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
+- [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
 
 ## TODO
 
