@@ -42,7 +42,12 @@ MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto win
 
 ##### ARM ASM
 
-You need gas-preprocessor.pl and cpp.exe from gcc toolchain to build asm code. Otherwise asm code will be disabled. Due to MS arm-asm is not well supported by ffmpeg, NEON is disabled to avoid build error.
+You need gas-preprocessor.pl and cpp.exe from gcc toolchain to build asm code. Otherwise asm code will be disabled.
+
+
+## Android
+
+Modify `NDK_ROOT=your/ndk/dir` in config-android.sh, and run `./build_ffmpeg.sh android`. gcc 4.9 is required.
 
 
 ## iOS
