@@ -49,6 +49,9 @@ You need gas-preprocessor.pl and cpp.exe from gcc toolchain to build asm code. O
 
 Modify `NDK_ROOT=your/ndk/dir` in config-android.sh, and run `./build_ffmpeg.sh android`. gcc 4.9 is required.
 
+#### clang
+
+Run `android_toolchain=clang ./build_ffmpeg.sh android`
 
 ## iOS
 
