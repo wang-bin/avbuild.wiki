@@ -62,7 +62,7 @@ To build for 1 architecture, run
 
 The result libraries are in sdk-ios-armv7.
 
-To build universal libraries supports all architectures (default are armv7, arm64, i386, x86_64), run
+To build s universal library supports all architectures (default are armv7, arm64, i386, x86_64), run
 
     export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
     ./ios.sh
@@ -75,5 +75,4 @@ The result libraries are in sdk-ios
 
 ## TODO
 
-- android multi archs
 - simplify vc build for desktop like winstore
