@@ -69,6 +69,8 @@ To build s universal library supports all architectures (default are armv7, arm6
 
 The result libraries are in sdk-ios
 
+**Bitcode** is enabled for devices by default. To disable bitcode, run `BITCODE=0 ./build_ffmpeg.sh ...` or `BITCODE=0 ./ios.sh` instead
+
 ## Prebuilt FFmpeg
 
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
