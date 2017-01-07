@@ -73,7 +73,7 @@ The result libraries are in sdk-ios
 
 Use `IOS_VERSION` to control mininal target version: `IOS_VERSION=5.0 ./build_ffmpeg.sh ios armv7`
 
-To build iOS 5.0 or older with new xcode(8 for example), you need to copy crt1.3.1.o and crt1.o to iOS sdk
+To build iOS 5.0 or older with new xcode(8 for example), you need to copy `crt1.3.1.o` and `crt1.o` to iOS sdk
 
 ## Prebuilt FFmpeg
 
