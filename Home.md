@@ -71,6 +71,10 @@ The result libraries are in sdk-ios
 
 **Bitcode** is enabled for devices by default. To disable bitcode, run `BITCODE=0 ./build_ffmpeg.sh ...` or `BITCODE=0 ./ios.sh` instead
 
+Use `IOS_VERSION` to control mininal target version: `IOS_VERSION=5.0 ./build_ffmpeg.sh ios armv7`
+
+To build iOS 5.0 or older with new xcode(8 for example), you need to copy crt1.3.1.o and crt1.o to iOS sdk
+
 ## Prebuilt FFmpeg
 
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
