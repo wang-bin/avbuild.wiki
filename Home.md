@@ -75,10 +75,6 @@ Use `IOS_VERSION` to control mininal target version: `IOS_VERSION=5.0 ./build_ff
 
 To build iOS 5.0 or older version with the latest SDK, you may need to copy `crt1.3.1.o` and `crt1.o` to iOS sdk `/usr/lib` dir.
 
-## Prebuilt FFmpeg
-
-- [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
-
 
 ## Raspberry Pi
 
@@ -97,6 +93,12 @@ Download toolchains and sysroot
 - https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
 
 The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./build_ffmpeg.sh rpi` or `CROSS_PREFIX=your_prefix SYSROOT=your_sysroot ./build_ffmpeg.sh rpi`.
+
+
+## Prebuilt FFmpeg
+
+- [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
+
 
 ## TODO
 
