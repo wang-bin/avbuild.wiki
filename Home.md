@@ -79,6 +79,25 @@ To build iOS 5.0 or older version with the latest SDK, you may need to copy `crt
 
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
 
+
+## Raspberry Pi
+
+#### Host Build
+
+./build_ffmpeg.sh rpi
+
+#### Cross Build
+
+Download toolchains and sysroot
+
+- http://gnutoolchains.com/raspberry/ (windows, sysroot included)
+- http://www.jaredwolff.com/toolchains/ (macOS)
+- https://developer.arm.com/open-source/gnu-toolchain/gnu-rm
+- https://launchpad.net/gcc-arm-embedded
+- https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
+
+The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./build_ffmpeg.sh rpi` or `CROSS_PREFIX=your_prefix SYSROOT=your_sysroot ./build_ffmpeg.sh rpi`.
+
 ## TODO
 
 - simplify vc build for desktop like winstore
