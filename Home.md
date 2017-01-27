@@ -23,6 +23,10 @@ in config-android.sh.
 After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}`
 
 
+## MinGW Cross Build
+
+Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 i686` or `./build_ffmpeg.sh mingw64 x86_64`
+
 ## Build with VC 2013 for Windows Desktop
 
 Open vs prompt, go to msys' bin dir and run
