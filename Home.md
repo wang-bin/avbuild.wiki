@@ -25,7 +25,7 @@ After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${
 
 ## MinGW Cross Build
 
-Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 i686` or `./build_ffmpeg.sh mingw64 x86_64`
+Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 x86` or `./build_ffmpeg.sh mingw64 x86_64`
 
 ## Build with VC 2013 for Windows Desktop
 
@@ -75,7 +75,7 @@ The result libraries are in sdk-ios
 
 **Bitcode** is enabled for devices by default. To disable bitcode, run `BITCODE=0 ./build_ffmpeg.sh ...` or `BITCODE=0 ./ios.sh` instead
 
-Use `IOS_VERSION` to control mininal target version: `IOS_VERSION=5.0 ./build_ffmpeg.sh ios armv7`
+Use `./build_ffmpeg.sh ios5.0 armv7` to set minimal supported iOS version (5.0 here)
 
 To build iOS 5.0 or older version with the latest SDK, you may need to copy `crt1.3.1.o` and `crt1.o` to iOS sdk `/usr/lib` dir.
 
