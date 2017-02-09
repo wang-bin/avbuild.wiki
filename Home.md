@@ -4,7 +4,7 @@ Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, maemo5, ma
     export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
     ./build_ffmpeg.sh            # build for host platform
 
-You can pass an arguments to the script, `./build_ffmpeg.sh TARGET_OS TARGET_ARCH`.
+You can pass arguments to the script, `./build_ffmpeg.sh TARGET_OS TARGET_ARCH`.
 
 For example
 
@@ -29,9 +29,7 @@ Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 x86
 
 MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat. Click a shortcut in **tools** dir. Follow the guide in the new shell window.
 
-##### ARM ASM
-
-gas-preprocessor.pl and cpp.exe from gcc toolchain is required to build arm asm code. Otherwise asm code will be disabled.
+- gas-preprocessor.pl and cpp.exe from gcc toolchain is required to build arm asm code. Otherwise asm will be disabled.
 
 > You can also start a vs prompt, go to msys' bin dir and run `sh --login -i` and `./build_ffmpeg.sh vc` to build for desktop
 
@@ -84,6 +82,9 @@ Download toolchains and sysroot
 
 The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./build_ffmpeg.sh rpi` or `CROSS_PREFIX=your_prefix SYSROOT=your_sysroot ./build_ffmpeg.sh rpi`.
 
+## Lite Build
+
+Copy config-lite.sh to config.sh. Only frequently used features are enabled. Encoding is disabled except hardware accelerated encoders.
 
 ## Prebuilt FFmpeg
 
