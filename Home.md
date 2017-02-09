@@ -14,55 +14,43 @@ For example
 
 You may have to set some vars in `config-${TARGET_OS}.sh`.
 
-For example build for android, you have to set
-
-    NDK_ROOT=your/ndk/dir
-
-in config-android.sh.
-
 After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}`
 
+## Houst Build
 
-## MinGW Cross Build
+`./build_ffmpeg.sh`
+
+
+## Windows Desktop (MinGW Cross Build)
 
 Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 x86` or `./build_ffmpeg.sh mingw64 x86_64`
 
-## Build with VC 2013 for Windows Desktop
+## Windows Desktop and Store/Phone (VC)
 
-Open vs prompt, go to msys' bin dir and run
+MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat. Click a shortcut in **tools** dir. Follow the guide in the new shell window.
 
-    sh --login -i
+##### ARM ASM
 
-Then your are ready to use bash environment and with VC environment. Then go to ffmpeg source dir and run './build_ffmpeg.sh vc'
+gas-preprocessor.pl and cpp.exe from gcc toolchain is required to build arm asm code. Otherwise asm code will be disabled.
 
-if get error about gawk, just ignore `make -ki`
+> You can also start a vs prompt, go to msys' bin dir and run `sh --login -i` and `./build_ffmpeg.sh vc` to build for desktop
 
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
 
-## Windows Store
-
-MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat in this project dir. Goto winstore dir, click a shortcut. Follow the guide in the new shell window.
-
-##### ARM ASM
-
-You need gas-preprocessor.pl and cpp.exe from gcc toolchain to build asm code. Otherwise asm code will be disabled.
-
-
 ## Android
 
-Modify `NDK_ROOT=your/ndk/dir` in config-android.sh, and run `./build_ffmpeg.sh android`. gcc 4.9 is required.
+Environment var `ANDROID_NDK` is required
 
-#### clang
-
-Run `android_toolchain=clang ./build_ffmpeg.sh android`
+    ./build_ffmpeg.sh android [armv5|armv7|x86]                         # gcc
+    android_toolchain=clang ./build_ffmpeg.sh android [armv5|armv7|x86] # clang
 
 ## iOS
 
 To build for 1 architecture, run
 
     export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
-    ./build_ffmpeg.sh ios armv7 # or arm64, i386 etc
+    ./build_ffmpeg.sh ios armv7 # or arm64, i386, x86, x86_64 etc.
 
 The result libraries are in sdk-ios-armv7.
 
@@ -75,16 +63,14 @@ The result libraries are in sdk-ios
 
 **Bitcode** is enabled for devices by default. To disable bitcode, run `BITCODE=0 ./build_ffmpeg.sh ...` or `BITCODE=0 ./ios.sh` instead
 
-Use `./build_ffmpeg.sh ios5.0 armv7` to set minimal supported iOS version (5.0 here)
-
-To build iOS 5.0 or older version with the latest SDK, you may need to copy `crt1.3.1.o` and `crt1.o` to iOS sdk `/usr/lib` dir.
+Use `./build_ffmpeg.sh ios4.0 armv7` to set minimal supported iOS version (4.0 here)
 
 
 ## Raspberry Pi
 
 #### Host Build
 
-./build_ffmpeg.sh rpi
+    ./build_ffmpeg.sh rpi # parameter rpi to set special features. TODO: auto detect
 
 #### Cross Build
 
@@ -102,8 +88,3 @@ The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` t
 ## Prebuilt FFmpeg
 
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
-
-
-## TODO
-
-- simplify vc build for desktop like winstore
