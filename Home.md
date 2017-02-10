@@ -16,7 +16,7 @@ You may have to set some vars in `config-${TARGET_OS}.sh`.
 
 After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}`
 
-## Houst Build
+## Host Build
 
 `./build_ffmpeg.sh`
 
@@ -25,15 +25,13 @@ After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${
 
 Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 x86` or `./build_ffmpeg.sh mingw64 x86_64`
 
-## Windows Desktop and Store/Phone (VC)
+## Windows Desktop/Store/Phone (VC)
 
 MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat. Click a shortcut in **tools** dir. Follow the guide in the new shell window.
 
 - gas-preprocessor.pl and cpp.exe from gcc toolchain is required to build arm asm code. Otherwise asm will be disabled.
 
 > You can also start a vs prompt, go to msys' bin dir and run `sh --login -i` and `./build_ffmpeg.sh vc` to build for desktop
-
-ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
 
 ## Android
@@ -42,6 +40,7 @@ Environment var `ANDROID_NDK` is required
 
     ./build_ffmpeg.sh android [armv5|armv7|x86]                         # gcc
     android_toolchain=clang ./build_ffmpeg.sh android [armv5|armv7|x86] # clang
+
 
 ## iOS
 
