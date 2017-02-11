@@ -63,13 +63,7 @@ The result libraries are in sdk-ios
 Use `./build_ffmpeg.sh ios4.0 armv7` to set minimal supported iOS version (4.0 here)
 
 
-## Raspberry Pi
-
-#### Host Build
-
-    ./build_ffmpeg.sh rpi # parameter rpi to set special features. TODO: auto detect
-
-#### Cross Build
+## Raspberry Pi Cross Build
 
 Download toolchains and sysroot
 
