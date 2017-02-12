@@ -21,11 +21,13 @@ After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${
 `./build_ffmpeg.sh`
 
 
-## Windows Desktop (MinGW Cross Build)
+## Windows
+
+### MinGW Cross Build
 
 Install mingw-w64 compiler on linux or macOS, run `./build_ffmpeg.sh mingw64 x86` or `./build_ffmpeg.sh mingw64 x86_64`
 
-## Windows Desktop/Store/Phone (VC)
+### Windows Desktop(MinGW/VC), Store, Phone
 
 MSYS2 is required. Modify `MSYS2_BIN` in msys2.bat. Click a shortcut in **tools** dir. Follow the guide in the new shell window.
 
