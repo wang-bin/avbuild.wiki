@@ -83,4 +83,5 @@ Copy config-lite.sh to config.sh. Only frequently used features are enabled. Enc
 
 ## Prebuilt FFmpeg
 
+- [avbuild on sourceforge for all platforms](https://sourceforge.net/projects/avbuild/files)
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
