@@ -37,26 +37,22 @@ Environment var `ANDROID_NDK` is required. `./avbuild.sh android "arch1 arch2 ..
 
 The result dir struct is `sdk-android-{gcc,clang}/{include,lib/{armeabi,armeabi-v7a,arm64,x86}}`
 
+>TODO: `./avbuild android-$version ...`
+
 ## iOS
-
-To build for 1 architecture, run
-
-    export FFSRC=/path/to/ffmpeg    # if no ffmpeg source fold under this dir
-    ./avbuild.sh ios armv7          # or arm64, i386, x86, x86_64 etc.
-
-The result libraries are in sdk-ios-armv7.
 
 To build universal library contains multiple architectures (default are armv7, arm64, i386, x86_64), run `./avbuild.sh ios "arch1 arch2 ..."`
 
     export FFSRC=/path/to/ffmpeg     # if no ffmpeg source fold under this dir
-    ./avbuild.sh ios                 # armv7, arm64, i386, x86_64
-    ./avbuild.sh ios "armv7 arm64"
+    ./avbuild.sh ios                 # armv7, arm64, i386, x86_64. destination dir is sdk-ios
+    ./avbuild.sh ios "armv7 arm64"   # build for armv7 and arm64. destination dir is sdk-ios
+    ./avbuild.sh ios "arm64"         # build for arm64 only, destination dir is sdk-ios-arm64
 
-The result libraries are in sdk-ios
+The result libraries are in sdk-ios for multiple architectures build.
 
 **Bitcode** is enabled for devices by default. To disable bitcode, run `BITCODE=0 ./avbuild.sh ...` or `BITCODE=0 ./ios.sh` instead
 
-Use `./avbuild.sh ios4.0 armv7` to set minimal supported iOS version (4.0 here)
+Use `./avbuild.sh ios4.0 ...` to set minimal supported iOS version (4.0 here)
 
 
 ## Raspberry Pi Cross Build
