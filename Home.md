@@ -37,7 +37,7 @@ Environment var `ANDROID_NDK` is required. `./avbuild.sh android "arch1 arch2 ..
 
 The result dir struct is `sdk-android-{gcc,clang}/{include,lib/{armeabi,armeabi-v7a,arm64,x86}}`
 
->TODO: `./avbuild android-$version ...`
+>TODO: `./avbuild android$version ...`
 
 ## iOS
 
