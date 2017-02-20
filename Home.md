@@ -1,19 +1,11 @@
 
-Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, meego, sailfish os etc. Just run
+Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, meego, sailfish os etc.
 
-    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
-    ./avbuild.sh                 # build for host platform
-
-You can pass arguments to the script, `./avbuild.sh $TARGET_OS $TARGET_ARCH`.
-
-For example
-
-    ./avbuild.sh android armv7     # android armv7
-    ./avbuild.sh ios arm64
+You can pass arguments to the script, `./avbuild.sh $TARGET_OS "$TARGET_ARCHS"`.
 
 You may have to set some vars in `config-${TARGET_OS}.sh`.
 
-After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}`
+After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${TARGET_ARCH}` for single architecture build.
 
 ## Host Build
 
@@ -35,25 +27,30 @@ MSYS2 is required. Environment var `MSYS2_DIR` must be set, for example `C:\msys
 
 ## Android
 
-Environment var `ANDROID_NDK` is required
+Environment var `ANDROID_NDK` is required. `./avbuild.sh android "arch1 arch2 ... arch1-clang arch2-clang..."`
 
-    ./avbuild.sh android [armv5|armv7|x86]                         # gcc
-    android_toolchain=clang ./avbuild.sh android [armv5|armv7|x86] # clang
+    export FFSRC=/path/to/ffmpeg              # if no ffmpeg source fold under this dir
+    ./avbuild.sh android                      # gcc build for default archs (armv5, armv7, arm64, x86)
+    ./avbuild.sh android armv7                # gcc build for armv7
+    ./avbuild.sh android "armv7 arm64"        # gcc build for armv7 and arm64
+    ./avbuild.sh android "armv7-clang arm64"  # clang build for armv7, gcc build for arm64
 
+The result dir struct is `sdk-android-{gcc,clang}/{include,lib/{armeabi,armeabi-v7a,arm64,x86}}`
 
 ## iOS
 
 To build for 1 architecture, run
 
-    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
-    ./avbuild.sh ios armv7 # or arm64, i386, x86, x86_64 etc.
+    export FFSRC=/path/to/ffmpeg    # if no ffmpeg source fold under this dir
+    ./avbuild.sh ios armv7          # or arm64, i386, x86, x86_64 etc.
 
 The result libraries are in sdk-ios-armv7.
 
-To build s universal library supports all architectures (default are armv7, arm64, i386, x86_64), run
+To build universal library contains multiple architectures (default are armv7, arm64, i386, x86_64), run `./avbuild.sh ios "arch1 arch2 ..."`
 
-    export FFSRC=/path/to/ffmpeg # if no ffmpeg source fold under this dir
-    ./ios.sh
+    export FFSRC=/path/to/ffmpeg     # if no ffmpeg source fold under this dir
+    ./avbuild.sh ios                 # armv7, arm64, i386, x86_64
+    ./avbuild.sh ios "armv7 arm64"
 
 The result libraries are in sdk-ios
 
