@@ -67,7 +67,7 @@ Download toolchains and sysroot
 - https://launchpad.net/gcc-arm-embedded
 - https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
 
-The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi` or `CROSS_PREFIX=your_prefix SYSROOT=your_sysroot ./avbuild.sh rpi`.
+The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi #or rpi2, rpi3` or `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi`.
 
 ## Lite Build
 
