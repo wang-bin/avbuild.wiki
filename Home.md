@@ -59,15 +59,19 @@ Use `./avbuild.sh ios4.0 ...` to set minimal supported iOS version (4.0 here)
 
 ## Raspberry Pi Cross Build
 
-Download toolchains and sysroot
+Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
 - http://gnutoolchains.com/raspberry/ (windows, sysroot included)
 - http://www.jaredwolff.com/toolchains/ (macOS)
-- https://developer.arm.com/open-source/gnu-toolchain/gnu-rm
-- https://launchpad.net/gcc-arm-embedded
 - https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
 
 The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi #or rpi2, rpi3` or `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi`.
+
+### Clang
+
+`CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi clang-5.0`
+
+- TODO: clang+lld without tools from gcc
 
 ## Lite Build
 
