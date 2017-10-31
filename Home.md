@@ -71,7 +71,7 @@ The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` t
 
 ### Clang
 
-Requirements: clang + lld + sysroot
+Requirements: [clang + lld](http://releases.llvm.org) + [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
 Ubuntu install: `apt install clang-5.0 lld-5.0 # latest release`
 
