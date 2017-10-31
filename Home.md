@@ -86,7 +86,7 @@ Examples:
 
 #### Known Issues
 - gcc-7-arm-linux-gnueabihf asm generates wrong code, results in bus error on pi
-- clang asm can not build swscale
+- clang asm can not build swscale: https://travis-ci.org/wang-bin/avbuild/jobs/294735568
 
 ## Lite Build
 
