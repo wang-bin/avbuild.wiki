@@ -1,5 +1,5 @@
 
-Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, meego, sailfish os etc.
+Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, raspberry pi, sailfish etc.
 
 You have to set FFmpeg source dir before build: `export FFSRC=ffmpeg/source/dir`
 
@@ -59,6 +59,8 @@ Use `./avbuild.sh ios4.0 ...` to set minimal supported iOS version (4.0 here)
 
 ## Raspberry Pi Cross Build
 
+### GCC
+
 Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
 - http://gnutoolchains.com/raspberry/ (windows, sysroot included)
@@ -69,9 +71,22 @@ The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` t
 
 ### Clang
 
-`CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi clang-5.0`
+Requirements: clang + lld + sysroot
 
-- TODO: clang+lld without tools from gcc
+Ubuntu install: `apt install clang-5.0 lld-5.0 # latest release`
+
+If lld is found, gcc cross toolchain and `CROSS_PREFIX` is not required. You can build on any host such as windows, linux and macOS
+
+If lld is not found, gcc cross toolchain is required to invoke binutils such as strip, ld.
+
+Examples:
+
+- clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6zk-clang-5.0`
+- clang + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-a-clang-5.0`
+
+#### Known Issues
+- gcc-7-arm-linux-gnueabihf asm generates wrong code, results in bus error on pi
+- clang asm can not build swscale
 
 ## Lite Build
 
