@@ -85,8 +85,29 @@ Examples:
 - clang + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-a-clang-5.0`
 
 #### Known Issues
-- gcc-7-arm-linux-gnueabihf asm generates wrong code, results in bus error on pi
 - clang asm can not build swscale: https://travis-ci.org/wang-bin/avbuild/jobs/294735568
+
+
+## Multiarch Build for All Platforms
+
+FFmpeg configure script is slow because only 1 job is running. Multiarch build can simultaneously run configure to reduce configure time. In build command `$ENV_VARS ./avbuild.sh $TARGET_OS "$TARGET_ARCHS"`, `"$TARGET_ARCHS"` can be a list of target `arch[-compiler]`. For example:
+
+```
+./avbuild android "armv7 armv8-clang"
+./avbuild mingw64 "x86 x86_64"
+./avbuild rpi "armv6-clang-5.0 armv7 armv8"
+./avbuild ios "arm64 x86_64"
+```
+
+The result directory structure is
+```
+sdk-$TARGET_ARCHS-$COMPILER1
+                           /arch11
+                           /arch12
+sdk-$TARGET_ARCHS-$COMPILER2
+                           /arch21
+                           /arch22
+```
 
 ## Lite Build
 
