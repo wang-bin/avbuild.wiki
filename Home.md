@@ -43,7 +43,6 @@ Unified headers are used if present.
 
 The result dir struct is `sdk-android-{gcc,clang}/{include,lib/{armeabi,armeabi-v7a,arm64,x86}}`
 
->TODO: `./avbuild android$version ...`
 
 ## iOS
 
@@ -71,7 +70,7 @@ Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files
 - http://www.jaredwolff.com/toolchains/ (macOS)
 - https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
 
-The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi #or rpi2, rpi3` or `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi`.
+The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi ["arch1 arch2..."]` or `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi ["arch1 arch2..."]`. `arch*` can be armv6, armv7 and armv8
 
 ### Clang
 
