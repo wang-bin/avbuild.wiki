@@ -29,12 +29,14 @@ MSYS2 is required. Environment var `MSYS2_DIR` must be set, for example `C:\msys
 
 ## Android
 
-Environment var `ANDROID_NDK` is required. `./avbuild.sh android "arch1 arch2 ... arch1-clang arch2-clang..."`
+Environment var `ANDROID_NDK` is required. `./avbuild.sh android[api_level] "arch1 arch2 ... arch1-clang arch2-clang..."`
+
+`api_level` can be empty to use default value. Default is 14 for 32bit and 21 for 64bit.
 
     export FFSRC=/path/to/ffmpeg              # if no ffmpeg source fold under this dir
     ./avbuild.sh android                      # gcc build for default archs (armv5, armv7, arm64, x86)
     ./avbuild.sh android armv7                # gcc build for armv7
-    ./avbuild.sh android "armv7 arm64"        # gcc build for armv7 and arm64
+    ./avbuild.sh android14 "armv7 arm64"      # gcc build for armv7 api level 14 and arm64 api level 21(21 is min level for 64bit)
     ./avbuild.sh android "armv7-clang arm64"  # clang build for armv7, gcc build for arm64
 
 The result dir struct is `sdk-android-{gcc,clang}/{include,lib/{armeabi,armeabi-v7a,arm64,x86}}`
