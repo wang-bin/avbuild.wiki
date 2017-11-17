@@ -18,7 +18,7 @@ After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${
 
 ### MinGW Cross Build
 
-Install mingw-w64 compiler on linux or macOS, run `./avbuild.sh mingw64 x86` or `./avbuild.sh mingw64 x86_64`
+Install mingw-w64 compiler on linux or macOS, run `./avbuild.sh mingw x86` or `./avbuild.sh mingw x86_64` for single arch build, run `./avbuild.sh mingw "x86 x86_64"` for multi arch build
 
 ### Windows Desktop(MinGW/VC), Store, Phone
 
@@ -97,7 +97,7 @@ FFmpeg configure script is slow because only 1 job is running. Multiarch build c
 
 ```
 ./avbuild android "armv7 armv8-clang"
-./avbuild mingw64 "x86 x86_64"
+./avbuild mingw "x86 x86_64"
 ./avbuild rpi "armv6-clang-5.0 armv7 armv8"
 ./avbuild ios "arm64 x86_64"
 ```
