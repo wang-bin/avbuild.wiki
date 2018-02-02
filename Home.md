@@ -78,17 +78,20 @@ Requirements: [clang + lld](http://releases.llvm.org) + [sysroot](https://source
 
 Ubuntu install: `apt install clang-5.0 lld-5.0 # latest release`
 
+Homebrew install(for Apple clang + lld build): `brew install llvm`
+
 If lld is found, gcc cross toolchain and `CROSS_PREFIX` is not required. You can build on any host such as windows, linux and macOS
 
 If lld is not found, gcc cross toolchain is required to invoke binutils such as strip, ld.
 
 Examples:
 
-- clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6zk-clang-5.0`
-- clang + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-a-clang-5.0`
+- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6zk-clang-5.0`
+- system clang(apple on mac) + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-a-clang`
 
 #### Known Issues
-- clang asm can not build swscale: https://travis-ci.org/wang-bin/avbuild/jobs/294735568
+- clang asm can not build swscale: https://travis-ci.org/wang-bin/avbuild/jobs/294735568, apple clang has no such problem. So prebuilt packages on sourceforge containing `-clang` are built without swscale, please use packages containing `-appleclang` instead https://sourceforge.net/projects/avbuild/files/raspberry-pi/ffmpeg-3.4.1-raspberry-pi-appleclang-lite.tar.xz/download
+  
 
 
 ## Multiarch Build for All Platforms
