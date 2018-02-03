@@ -1,8 +1,8 @@
 Supported host Platforms:
-- Raspberry Pi
-- Windows
-- Linux
-- macOS
+- [x] Raspberry Pi
+- [x] Windows
+- [x] Linux
+- [x] macOS
 
 ## GCC
 
