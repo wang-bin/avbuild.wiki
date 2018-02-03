@@ -1,3 +1,8 @@
+Supported host Platforms:
+- Windows
+- Linux
+- macOS
+
 ## On Windows
 
 Requirements: 
