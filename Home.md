@@ -41,7 +41,7 @@ sdk-$TARGET_ARCHS-$COMPILER2
 
 Copy config-lite.sh to config.sh. Only frequently used features are enabled. Encoding is disabled except hardware accelerated encoders.
 
-## Prebuilt FFmpeg
+# Prebuilt FFmpeg
 
 - [avbuild on sourceforge for all platforms](https://sourceforge.net/projects/avbuild/files)
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
