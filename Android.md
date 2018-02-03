@@ -1,5 +1,13 @@
 
-Requirements: environment var `ANDROID_NDK`
+Supported host Platforms:
+- Windows
+- Linux
+- macOS
+
+Requirements:
+- environment var `ANDROID_NDK`
+- gcc>=4.8, or clang
+- Unified headers or not
 
 Command:
 `./avbuild.sh android[api_level] "arch1 arch2 ... arch1-clang arch2-clang..."`
