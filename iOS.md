@@ -1,4 +1,7 @@
 
+Supported host Platforms:
+- macOS
+
 To build universal library contains multiple architectures (default are armv7, arm64, i386, x86_64), run `./avbuild.sh ios[version] "arch1 arch2 ..."`
 
 `version` is min deployment target version. The default version is 5.0 for 32bit and 7.0 for 64bit. Leave it empty to use default version
