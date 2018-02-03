@@ -1,3 +1,8 @@
+Supported host Platforms:
+
+- [x] Windows
+- [ ] Linux
+- [ ] macOS
 
 Requirements:
 - MSYS2
