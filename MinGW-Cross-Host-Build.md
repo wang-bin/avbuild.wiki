@@ -1,8 +1,8 @@
 ## On Windows
 
-Requirements: MSYS2
-
-Install MSYS2 packages: `pacman -Sy --needed diffutils gawk patch pkg-config mingw-w64-i686-gcc mingw-w64-x86_64-gcc nasm yasm`
+Requirements: 
+- MSYS2
+- MSYS2 packages: `pacman -Sy --needed diffutils gawk patch pkg-config mingw-w64-i686-gcc mingw-w64-x86_64-gcc nasm yasm`
 
 Build command: `./avbuild.sh`
 
