@@ -13,6 +13,8 @@ After building, the result headers and libs you need are in `sdk-${TARGET_OS}-${
 
 ## Host Build
 
+Build on windows, linux, macOS, raspberry pi in bash environment. Target platform is host
+
 `./avbuild.sh`
 
 
