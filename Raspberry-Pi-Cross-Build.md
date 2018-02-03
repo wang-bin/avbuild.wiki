@@ -1,3 +1,9 @@
+Supported host Platforms:
+- Raspberry Pi
+- Windows
+- Linux
+- macOS
+
 ## GCC
 
 Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
