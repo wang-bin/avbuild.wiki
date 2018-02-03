@@ -1,8 +1,8 @@
 
 Supported host Platforms:
-- Windows
-- Linux
-- macOS
+- [x] Windows
+- [x] Linux
+- [x] macOS
 
 Requirements:
 - environment var `ANDROID_NDK`
