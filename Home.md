@@ -1,9 +1,11 @@
 
 Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, raspberry pi, sailfish etc.
 
-You have to set FFmpeg source dir before build: `export FFSRC=ffmpeg/source/dir`
+# for All Platforms
 
-You can pass arguments to the script, `./avbuild.sh $TARGET_OS "$TARGET_ARCHS"`.
+- Set FFmpeg source dir in shell environment before build: `export FFSRC=ffmpeg/source/dir`
+
+- You can pass arguments to the script, `./avbuild.sh $TARGET_OS "$TARGET_ARCHS"`.
 
 You may have to set some vars in `config-${TARGET_OS}.sh`.
 
