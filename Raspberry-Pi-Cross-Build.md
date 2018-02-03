@@ -28,8 +28,8 @@ If lld is not found, gcc cross toolchain is required to invoke binutils such as 
 
 Examples:
 
-- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6zk-clang-5.0`
-- system clang(apple on mac) + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-a-clang`
+- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6-clang-5.0`
+- system clang(apple on mac) + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-clang`
 
 #### Known Issues
 - opensource clang(including android toolchain) asm can not build swscale: https://travis-ci.org/wang-bin/avbuild/jobs/294735568, apple clang has no such problem. So prebuilt packages on sourceforge containing `-clang` are built without swscale, please use packages containing `-appleclang` instead https://sourceforge.net/projects/avbuild/files/raspberry-pi/ffmpeg-3.4.1-raspberry-pi-appleclang-lite.tar.xz/download
