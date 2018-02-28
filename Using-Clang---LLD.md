@@ -1,5 +1,5 @@
 ## Problems to cross build with VC+Win SDK
-- too many windows programs are used (winres for example)
+- too many windows programs are used (rc/winres for example)
 
 ## Problems using lld
 - does not support apple weak linking, can not recognize weak symbols in objects, lack of option -weak_framework, -weak-l etc.
