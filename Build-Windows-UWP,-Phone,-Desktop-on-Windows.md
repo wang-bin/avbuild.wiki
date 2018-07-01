@@ -1,10 +1,9 @@
-Supported host Platforms:
+Supported host platforms:
 
 - [x] Windows
-- [ ] Linux
-- [ ] macOS
 
 Requirements:
+- MSVC (if build with vc)
 - MSYS2
 - MSYS2 packages: `pacman -Sy --needed diffutils gawk patch pkg-config mingw-w64-i686-gcc mingw-w64-x86_64-gcc nasm yasm`
 - Environment var `MSYS2_DIR` must be set in [tools\msys2.bat](https://github.com/wang-bin/avbuild/blob/master/tools/msys2.bat#L5), for example `C:\msys64`. 
