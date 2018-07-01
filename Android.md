@@ -12,9 +12,9 @@ Requirements:
 Command:
 
 ```
-    ./avbuild.sh android[api_level] "arch1 arch2 ..."  # gcc toolchain. TODO: clang if no gcc is found
-    USE_TOOLCHAIN=clang ./avbuild.sh android[api_level] "arch1 arch2 ..." # clang for all
-    ./avbuild.sh android[api_level] "arch1 arch2-clang ..." # gcc toolchain for arch1, clang for arch2
+./avbuild.sh android[api_level] "arch1 arch2 ..."  # gcc toolchain. TODO: clang if no gcc is found
+USE_TOOLCHAIN=clang ./avbuild.sh android[api_level] "arch1 arch2 ..." # clang for all
+./avbuild.sh android[api_level] "arch1 arch2-clang ..." # gcc toolchain for arch1, clang for arch2
 ```
 
 `api_level` can be empty to use default value. Default is 14 for 32bit and 21 for 64bit.
