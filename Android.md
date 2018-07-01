@@ -9,6 +9,9 @@ Requirements:
 - gcc>=4.8, or clang
 - Unified headers or not
 
+Environment Variables:
+- USE_TOOLCHAIN: clang or gcc
+
 Command:
 
 ```
