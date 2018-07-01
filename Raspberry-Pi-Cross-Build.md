@@ -4,6 +4,10 @@ Supported host Platforms:
 - [x] Linux
 - [x] macOS
 
+Environment Variables:
+- USE_TOOLCHAIN: unset/empty, clang path, or simply clang(on macOS, it's xcode'c clang)
+- SYSROOT
+
 ## GCC
 
 Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
@@ -24,7 +28,7 @@ Requirements:
 - [clang + lld](http://releases.llvm.org)
 - [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
-Ubuntu install: `apt install clang-5.0 lld-5.0 # latest release`
+Ubuntu install: `apt install clang-6.0 lld-6.0 # latest release`
 
 Homebrew install(for Apple clang + lld build): `brew install llvm`
 
