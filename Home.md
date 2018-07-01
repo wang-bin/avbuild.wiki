@@ -20,13 +20,14 @@ Build on windows, linux, macOS, raspberry pi in bash environment. Target platfor
 
 ## Multiarch Build for All Platforms
 
-FFmpeg configure script is slow because only 1 job is running. Multiarch build can simultaneously run configure to reduce configure time. In build command `$ENV_VARS ./avbuild.sh $TARGET_OS "$TARGET_ARCHS"`, `"$TARGET_ARCHS"` can be a list of target `arch[-compiler]`. For example:
+FFmpeg configure script is slow because only 1 job is running. Multiarch build can simultaneously run configure to reduce configure time. In build command `$ENV_VARS ./avbuild.sh $TARGET_OS[$OS_VERSION] "$TARGET_ARCHS"`, `"$TARGET_ARCHS"` can be a list of target `arch[-compiler]`. For example:
 
 ```
-./avbuild android "armv7 armv8-clang"
-./avbuild mingw "x86 x86_64"
-./avbuild rpi "armv6-clang-5.0 armv7 armv8"
-./avbuild ios "arm64 x86_64"
+./avbuild.sh android "armv7 armv8-clang"
+./avbuild.sh mingw "x86 x86_64"
+./avbuild.sh rpi "armv6-clang-5.0 armv7 armv8"
+./avbuild.sh ios "arm64 x86_64"
+./avbuild.sh macos10.13
 ```
 
 The result directory structure is
