@@ -5,6 +5,7 @@ Supported host Platforms:
 - [x] Any platforms can run clang
 
 Requirements:
+- llvm tools: clang, lld, llvm-nm, llvm-ar etc.
 - [vcrt](https://sourceforge.net/projects/avbuild/files/dep/msvcrt-dev.7z/download) and [windows sdk](https://sourceforge.net/projects/avbuild/files/dep/winsdk.7z/download)
 - lower case symbolic links on case sensitive filesystems: run `./winsdk/lowercase.sh`
 
