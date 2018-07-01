@@ -10,7 +10,7 @@ Requirements:
 - Unified headers or not
 
 Environment Variables:
-- USE_TOOLCHAIN: clang or gcc
+- USE_TOOLCHAIN: unset/empty, clang or gcc
 
 Command:
 
