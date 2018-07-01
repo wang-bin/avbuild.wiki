@@ -38,5 +38,5 @@ If lld is not found, gcc cross toolchain is required to invoke binutils such as 
 
 Examples:
 
-- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6-clang-5.0`
+- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6-clang-6.0`
 - system clang(apple on mac) + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-clang`
