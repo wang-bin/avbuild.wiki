@@ -12,7 +12,8 @@ Requirements:
 Environment Variables:
 - USE_TOOLCHAIN: unset/empty, clang or gcc
 
-Default Compiler:
+**Default Compiler:**
+
 Running `./avbuild.sh android[api] ["arch1 arch2..."]` selects a default compiler, which is
 - gcc: if gcc exists, NDK<18
 - clang: if gcc does not exist, NDK>=18
