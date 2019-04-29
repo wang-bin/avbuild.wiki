@@ -12,10 +12,16 @@ Requirements:
 Environment Variables:
 - USE_TOOLCHAIN: unset/empty, clang or gcc
 
+Default Compiler:
+Running `./avbuild.sh android[api] ["arch1 arch2..."]` selects a default compiler, which is
+- gcc: if gcc exists, NDK<18
+- clang: if gcc does not exist, NDK>=18
+
+
 Command:
 
 ```
-./avbuild.sh android[api_level] "arch1 arch2 ..."  # gcc toolchain. TODO: clang if no gcc is found
+./avbuild.sh android[api_level] "arch1 arch2 ..."  # default toolchain
 USE_TOOLCHAIN=clang ./avbuild.sh android[api_level] "arch1 arch2 ..." # clang for all
 ./avbuild.sh android[api_level] "arch1 arch2-clang ..." # gcc toolchain for arch1, clang for arch2
 ```
