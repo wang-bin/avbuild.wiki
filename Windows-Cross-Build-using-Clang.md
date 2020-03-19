@@ -14,9 +14,9 @@ Environment Variables:
 - USE_TOOLCHAIN: clang path, or simply clang(on macOS, it's xcode'c clang)
 
 Command:
-`USE_TOOLCHAIN=clang-8 ./avbuild.sh win "arch1 arch2 ..."`, arch1/arch2 can be x86, x64 etc. If arch is not set, i.e. `USE_TOOLCHAIN=clang-8 ./avbuild.sh win`, then x86 and x64 will be built at the same time.
+`USE_TOOLCHAIN=clang-10 ./avbuild.sh win "arch1 arch2 ..."`, arch1/arch2 can be x86, x64 etc. If arch is not set, i.e. `USE_TOOLCHAIN=clang-10 ./avbuild.sh win`, then x86 and x64 will be built at the same time.
 
-`USE_TOOLCHAIN=clang-8 ./avbuild.sh uwp|winrt|winstore`: build for uwp
+`USE_TOOLCHAIN=clang-10 ./avbuild.sh uwp|winrt|winstore`: build for uwp
 
 
 Miscs:
