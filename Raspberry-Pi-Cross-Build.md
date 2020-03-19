@@ -28,7 +28,7 @@ Requirements:
 - [clang + lld](http://releases.llvm.org)
 - [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
-Ubuntu install: `apt install clang-6.0 lld-6.0 # latest release`
+Ubuntu install: `apt install clang-8 lld-8 # latest release. WARNING:lld-9 and later may result in invalid executable on armv6, maybe it's an lld bug`
 
 Homebrew install(for Apple clang + lld build): `brew install llvm`
 
