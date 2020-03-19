@@ -13,7 +13,8 @@ Environment Variables:
 Download toolchains and [sysroot](https://sourceforge.net/projects/avbuild/files/raspberry-pi/rpi-sysroot.tar.xz/download)
 
 - http://gnutoolchains.com/raspberry/ (windows, sysroot included)
-- http://www.jaredwolff.com/toolchains/ (macOS)
+- http://www.jaredwolff.com/toolchains/ (macOS gcc 5.2.0)
+- https://github.com/pretyman/raspberrypi2-mac-crosscompiler (macOS gcc4.9.2)
 - https://github.com/raspberrypi/tools/tree/master/arm-bcm2708 (linux)
 
 The default gcc is arm-linux-gnueabihf-gcc, sysroot is gcc sysroot. Set `PATH` to include gcc dir `export PATH=$GCC_BIN_DIR:$PATH`. Run `./avbuild.sh rpi ["arch1 arch2..."]` or `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi ["arch1 arch2..."]`. `arch*` can be armv6, armv7 and armv8
@@ -38,5 +39,5 @@ If lld is not found, gcc cross toolchain is required to invoke binutils such as 
 
 Examples:
 
-- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6-clang-6.0`
+- opensource clang + gcc binutils: `CROSS_PREFIX=gcc_prefix SYSROOT=your_sysroot ./avbuild.sh rpi armv6-clang-8`
 - system clang(apple on mac) + lld: `SYSROOT=your_sysroot ./avbuild.sh rpi armv7-clang`
