@@ -12,3 +12,6 @@ Build Steps:
 - Click a shortcut in [tools dir](https://github.com/wang-bin/avbuild/tree/master/tools). Follow the guide in the new shell window.
 
 > You can also start a vs prompt, go to msys' bin dir and run `sh --login -i` and `./avbuild.sh vc` to build for desktop
+
+## TODO
+- build in WSL
