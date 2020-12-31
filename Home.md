@@ -1,6 +1,4 @@
 
-Supports mingw gcc, msvc(>=2013) for desktop and store, android, ios, raspberry pi, sailfish etc.
-
 # for All Platforms
 
 - Set FFmpeg source dir in shell environment before build: `export FFSRC=ffmpeg/source/dir`
@@ -48,3 +46,8 @@ Copy config-lite.sh to config.sh. Only frequently used features are enabled. Enc
 
 - [avbuild on sourceforge for all platforms](https://sourceforge.net/projects/avbuild/files)
 - [QtAV sourceforge (windows, linux, android)](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
+- [Github Action](https://github.com/wang-bin/avbuild/actions) artifacts
+
+# Used by
+- [QtAV](https://github.com/wang-bin/QtAV)
+- [libmdk](https://github.com/wang-bin/mdk-sdk)
