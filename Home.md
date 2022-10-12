@@ -51,3 +51,4 @@ Copy config-lite.sh to config.sh. Only frequently used features are enabled. Enc
 # Used by
 - [QtAV](https://github.com/wang-bin/QtAV)
 - [libmdk](https://github.com/wang-bin/mdk-sdk)
+- [Gyroflow](https://github.com/gyroflow/gyroflow)
